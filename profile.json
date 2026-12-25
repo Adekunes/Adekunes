@@ -14,8 +14,6 @@
     {"slug": "create", "kicker": "CREATE", "title": "@itsabdulbuilds", "body": "Reels on the AI you didn't know you could do. New ones every week.", "theme": "bone"}
   ],
   "repos": [
-    {"slug": "amanah-care", "name": "amanah-care", "body": "Encrypted care log for families looking after an elderly parent. Built for MuslimHacks 2026.", "meta": "JavaScript · hackathon"},
-    {"slug": "ml-waleed-tameez", "name": "ml-waleed-tameez", "body": "Arabic study hub: numbers, nahw, makharij al-huruf and rada'ah as interactive pages.", "meta": "JavaScript · live"},
-    {"slug": "arsenal", "name": "arsenal", "body": "Agent-harness hooks, design rubrics and MCP references, salvaged from a dozen forks.", "meta": "JavaScript · toolkit"}
+    {"slug": "ml-waleed-tameez", "name": "ml-waleed-tameez", "body": "Arabic study hub: numbers, nahw, makharij al-huruf and rada'ah as interactive pages.", "meta": "JavaScript · live"}
   ]
 }
