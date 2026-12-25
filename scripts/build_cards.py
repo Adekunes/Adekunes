@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render the profile README cards (SVG) for github.com/Adekunes.
+"""Render the profile README cards (SVG) for github.com/itsabdulbuilds.
 
 Static cards (hero, pillars, repos) come from profile.json.
 Live cards (heatmap, stats) come from the GitHub GraphQL contribution calendar.
